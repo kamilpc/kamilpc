@@ -24,7 +24,7 @@ I love learning how people acquire foreign languages through interactive media -
 -  **What I like:** Second Language Acquisition (SLA), specifically in interactive media, and even more specifically in video games
 -  **Desktop:** Out of all the de's and wm's i tried (gnome, kde, sway(fx), hyprland) gnome remains my favorite. i should prefer hyprland cause it's made in poland but i just like how brainless cozy gnome is
 -  **My party trick:** I can type at around *200 WPM* (used to be top 30😊), very neat but not too useful, my brain is way slower than that 😭
--  **My regret is...** setting up `Kamillon125` as my github username when I was 15, like what was I thinking 😔 (update: got it fixed, i am kamilpc now. still not ideal, but way better).
+-  **My regret is...** setting up `Kamillon125` as my github username when I was 15, like what was I thinking 😔 (update: got it fixed, i am kamilpc now. still not ideal, but way better. the pc stands for purple cow cause i like milka chocolates).
 
 ---
 
