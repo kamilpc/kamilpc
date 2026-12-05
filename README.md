@@ -22,9 +22,9 @@ I love learning how people acquire foreign languages through interactive media -
 -  **What I'm up to:** Trying to survive my MSc in Machine Learning & AI @ AGH University of Krakow
 -  **My background:** B.A. in Social Informatics, Game Studies research club, quant & qual research methods
 -  **What I like:** Second Language Acquisition (SLA), specifically in interactive media, and even more specifically in video games
--  **Desktop:** Out of all the de's and wm's i tried (gnome, kde, sway(fx), hyprland) gnome remains my favorite. i should prefer hyprland cause it's made in poland but i just like how brainless cozy gnome is
+-  **Desktop:** Out of all the DE's and WM's i tried (Gnome, KDE, sway(fx), Hyprland) Gnome remains my favorite. I should prefer Hyprland cause it's made in Poland but I just like how brainless cozy Gnome is.
 -  **My party trick:** I can type at around *200 WPM* (used to be top 30😊), very neat but not too useful, my brain is way slower than that 😭
--  **My regret is...** setting up `Kamillon125` as my github username when I was 15, like what was I thinking 😔 (update: got it fixed, i am kamilpc now. the pc stands for purple cow cause i like milka chocolates).
+-  **My regret is...** setting up `Kamillon125` as my github username when I was 15, like what was I thinking 😔 (update: got it fixed, I am kamilpc now. the pc stands for purple cow cause I like milka chocolates).
 
 ---
 
